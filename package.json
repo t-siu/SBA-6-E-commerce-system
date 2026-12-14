@@ -2,5 +2,27 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "typescript": "^7.0.2"
-  }
+  },
+  "name": "e-commerce-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "dependencies": {
+    "undici-types": "^8.9.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/t-siu/SBA-6-E-commerce-system.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/t-siu/SBA-6-E-commerce-system/issues"
+  },
+  "homepage": "https://github.com/t-siu/SBA-6-E-commerce-system#readme"
 }
