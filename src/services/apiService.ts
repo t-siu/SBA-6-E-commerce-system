@@ -7,7 +7,9 @@ export async function fetchProducts(): Promise<Product[]> {
   const response = await fetch(url);
 
   if (!response.ok) {
-    throw new ProductError(`Failed to fetch products (status ${response.status})`);
+    throw new ProductError(
+      `Failed to fetch products (status ${response.status})`,
+    );
   }
 
   const data = await response.json();
@@ -19,7 +21,7 @@ export async function fetchProducts(): Promise<Product[]> {
       item.title,
       item.price,
       item.discountPercentage,
-      item.category
+      item.category,
     );
     products.push(product);
   }
