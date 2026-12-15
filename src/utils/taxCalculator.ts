@@ -1,7 +1,12 @@
 import { Product } from "../models/Product.js";
 
-// Calculates and returns the dollar tax amount based on product category
+// Function to calculate tax amount
 export function calculateTax(product: Product): number {
-  const taxRate = product.category === "groceries" ? 0.03 : 0.0475;
-  return product.price * taxRate;
+  if (product.category !== "groceries") {
+    const taxAmount = (product.price * 4.75) / 100;
+    return taxAmount;
+  } else {
+    const taxAmount = (product.price * 3) / 100;
+    return taxAmount;
+  }
 }
