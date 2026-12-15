@@ -3,7 +3,7 @@ import { calculateDiscount } from "./utils/discountCalculator.js";
 import { calculateTax } from "./utils/taxCalculator.js";
 import { handleError } from "./utils/errorHandler.js";
 
-async function runStore(): Promise<void> {
+async function showProducts(): Promise<void> {
   try {
     const products = await fetchProducts();
 
@@ -24,4 +24,4 @@ async function runStore(): Promise<void> {
   }
 }
 
-runStore();
+showProducts();
